@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <title>Navbar and Card Example</title>
+</head>
+<body>
+    <nav class="navbar bg-dark">
+        <a href="" class="nav-link text-white">Home</a>
+        <a href="" id="keranjang" class="nav-link text-white">Keranjang</a> 
+    </nav>
+    <div class="container">
+        <div class="row">
+            <div class="col-3 mt-3">
+                <div class="card">
+                    <img src="man.jpg" alt="Gambar Card" class="card-img-top" style="height: 300px ">
+                    <div class="card-body">
+                        <h5 class="card-title">Super Man</h5>
+                        <p class="card-text">Maxine Myfield</p>
+                        <button class="btn btn-primary klikTombol">Beli</button> 
+                    </div>
+                </div>
+            </div>
+            <div class="col-3 mt-3">
+                <div class="card">
+                    <img src="women.jpg" alt="Gambar Card" class="card-img-top" style="height: 300px ">
+                    <div class="card-body">
+                        <h5 class="card-title">Super Women</h5>
+                        <p class="card-text">Jane Hopper</p>
+                        <button class="btn btn-primary klikTombol">Beli</button> 
+                    </div>
+                </div>
+            </div>
+            <div class="col-3 mt-3">
+                <div class="card">
+                    <img src="cie.jpg" alt="Gambar Card" class="card-img-top" style="height: 300px ">
+                    <div class="card-body">
+                        <h5 class="card-title">Super Man 2</h5>
+                        <p class="card-text">William Byers</p>
+                        <button class="btn btn-primary klikTombol">Beli</button> 
+                    </div>
+                </div>
+            </div>
+            <div class="col-3 mt-3">
+                <div class="card">
+                    <img src="menikah.jpg" alt="Gambar Card" class="card-img-top" style="height: 300px ">
+                    <div class="card-body">
+                        <h5 class="card-title">Super Man 3</h5>
+                        <p class="card-text">Robin Hood</p>
+                        <button class="btn btn-primary klikTombol">Beli</button> 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        var klikTombol = document.querySelectorAll(".klikTombol"); 
+
+        var keranjangNavbar = document.getElementById("keranjang");
+        var jumlahKlik = 0;
+
+        // Tambahkan event listener untuk setiap tombol
+        klikTombol.forEach(function(button) {
+            button.addEventListener("click", function (){
+                jumlahKlik++;
+                keranjangNavbar.textContent = "Keranjang (" + jumlahKlik + ")";
+            });
+        });
+    </script>
+</body>
+</html>

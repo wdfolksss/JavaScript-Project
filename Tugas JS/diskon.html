@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Program Sederhana JavaScript</h1>
+    <h2>Mehitung total belanja dan diskon
+    Masukkan jumlah belanja : <input id="jumlah_belanja" type="text">
+    <button onclick="hitungDiskon()">Proses</button><br />
+    <p id="potongan"></p>
+    <p id="jumlah_bayar"></p>
+    <script>
+        var jumlah_belanja;
+        var potonganText = document.getElementById("potongan");
+        var jumlah_bayarText = document.getElementById("jumlah_bayar");
+        function hitungDiskon() {
+            jumlah_belanja = parseFloat(document.getElementById("jumlah_belanja").value);
+            var potonganText = document.getElementById("potongan");
+            var jumlah_bayarText = document.getElementById("jumlah_bayar");
+            if (jumlah_belanja >= 10000) {
+                var potongan = jumlah_belanja * 0.1;
+                var jumlah_bayar = jumlah_belanja - potongan;
+                potonganText.innerHTML = "jumlah potongan : 10%";
+                jumlah_bayarText.innerHTML = jumlah_bayar - (jumlah_bayar * 0.1);
+                jumlah_bayarText.innerHTML = "Jumlah_bayar : " + jumlah_bayar;
+            } else {
+                potonganText.innerHTML = "jumlah potongan : 0%";
+                jumlah_bayarText.innerHTML = "Jumlah_bayar : " + jumlah_belanja;
+            }
+        }
+ </script>
+
+</body>
+</html>

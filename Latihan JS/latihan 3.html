@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function ubahData(){
+            document.getElementById("paragraf1").innerHTML ="Data Baru";
+        }
+        function getDataparagraf1(){
+            var data = document.getElementById('paragraf1').innerHTML;
+            alert(data);
+        }
+    </script>
+</head>
+<body>
+    <h1 id="paragraf1">Belajar JS tentang DOM</h1>
+    <input type="button" value="Ubah Data" onclick="ubahData()">
+    <input type="button" value="Cek Data" onclick="getDataparagraf1()">
+</body>
+</html>

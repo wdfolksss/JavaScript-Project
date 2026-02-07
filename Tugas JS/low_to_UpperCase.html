@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Program Sederhana JavaScript</h1>
+ <p><b>Mengubah huruf kecil ke huruf besar <br>
+ Masukkan Karakter/Huruf Kecil : <input id="karakter" type="text" >
+ <button onclick="ubahHuruf()">Ubah</button>
+ <script>
+    var karakter;
+    var text;
+    function ubahHuruf() {
+        var karakterInput = document.getElementById("karakter");
+        var karakter = karakterInput.value;
+        document.getElementById("karakter").value = karakter.toUpperCase();
+ }
+ </script>
+</body>
+</html>

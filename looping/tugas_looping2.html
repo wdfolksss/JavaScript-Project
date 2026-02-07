@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Looping 2</title>
+</head>
+<body>
+    <h1>Bulan & Tahun</h1>
+    <h3>Tahun</h3>
+    <select name="" id="tahun"></select>
+
+    <script>
+          const tahun = document.getElementById("tahun");
+          for (
+                var i=1950;
+                 i<=2024; //kalau nilainya false langsung ke tutup for
+                 i++
+          ){
+             const option = document.createElement("option");
+             option.text=i;
+             option.value=i;
+             tahun.add(option);
+          }
+    </script>
+    <h3>Bulan</h3>
+    <select name="" id="bulan"></select>
+    <script>
+        const bulan = document.getElementById("bulan");
+        for (
+            var i=1;
+            i<=12;
+            i++
+        ){
+            const option = document.createElement("option");
+            option.text=i;
+            option.value=i;
+            bulan.add(option);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Form Pembelian</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+    <!-- <script src="bootstrap/js/sweetalert2.all.min.js"></script> -->
+  </head>
+<body>
+    <div class="container mt-5 d-flex justify-content-center">
+        <form style="width: 500px;">
+            <div class="card border-0">
+                <div class="card-body">
+                    <h2 class="mb-4">App Kasir Sederhana</h2>
+                    <div class="mb-3 row">
+                        <div class="col-md-6">
+                            <label for="produk" class="form-label">Produk</label>
+                            <select class="form-select" id="produk">
+                                <option disabled selected>Pilih Produk</option>
+                                <option value="laptop">laptop</option>
+                                <option value="handphone">handphone</option>
+                                <option value="keyboard">keyboard</option>
+                                <option value="mouse">mouse</option>
+                            </select>
+                        </div>
+                        <div class="text-center mt-4 mb-3">
+                            <img id="gambarProduk" src="" alt="Gambar Produk" style="max-width: 300px; display: none;">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="harga" class="form-label">Harga Barang</label>
+                            <input type="text" class="form-control" id="harga" readonly>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="unit" class="form-label">Jumlah Pesanan</label>
+                        <input type="number" class="form-control"  id="unit"
+                            placeholder="Masukan jumlah unit yang akan dipesan">
+                    </div>
+                    <div class="mb-3">
+                        <label for="diskon" class="form-label">Diskon (%)</label>
+                        <input type="number" class="form-control"  id="diskon">
+                    </div>
+                    <div class="mb-3">
+                        <label for="pajak" class="form-label">Pajak (%)</label>
+                        <input type="number" class="form-control" id="pajak">
+                    </div>
+                    <div class="mb-3">
+                        <label for="bayar" class="form-label">Pembayaran</label>
+                        <input type="number" class="form-control"  id="bayar"
+                            placeholder="Lakukan Pembayaran">
+                    </div>
+                    <div class="mb-3">
+                        <label for="totalharga" class="form-label">Total Harga</label>
+                        <input type="text" class="form-control" id="totalharga" placeholder="Harga akan muncul otomatis"
+                            readonly>
+                    </div>
+                    <div class="mb-1">
+                        <label for="kembalian" class="form-label">kembalian</label>
+                        <input type="text" class="form-control" id="kembalian" readonly>
+                    </div>
+                </div>
+                <div class="m-3">
+                    <button type="button" onclick="submitPembayaran()" id="button" class="btn btn-success" style="width: 100%;">Bayar</button>
+                </div>
+            </div>
+        </form>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

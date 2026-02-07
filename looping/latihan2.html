@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 2</title>
+</head>
+<body>
+    <h1>Latihan Looping</h1>
+    <h1>Tanggal</h1>
+
+    <select name="">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+    </select>
+
+    <h1>Tanggal Menggunakan For</h1>
+    <select name="" id="tanggal"></select>
+
+    <script>
+          const tanggal = document.getElementById("tanggal");
+          for (
+                var i=1;
+                 i<=31; //kalau nilainya false langsung ke tutup for
+                 i++
+          ){
+             const option = document.createElement("option");
+             option.text=i;
+             option.value=i;
+             tanggal.add(option);
+          }
+    </script>
+</body>
+</html>

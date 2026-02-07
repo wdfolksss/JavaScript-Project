@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Program Sederhana JavaScrift</h1>
+    <p>Menghitung Jumlah Karakter</p>
+        Masukkan Karakter : <input id="karakter" type="text" onkeyup="countCharacters()"> <br/>
+        <p>Jumlah : <span id="jumlah"></span></p>
+        <script>
+            function countCharacters(){
+                var karakter = document.getElementById("karakter").value;
+                 var text = karakter;
+                 document.getElementById("jumlah").innerHTML = text.length;
+            }
+        
+        function onkeyUp() {
+        let karakter = document.getElementById("karakter").value;
+        let text = karakter
+        let jumlah = document.getElementById("jumlah").innerHTML = text.length;
+        }
+        </script>
+</body>
+</html>
